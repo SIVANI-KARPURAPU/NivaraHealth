@@ -1,0 +1,385 @@
+/* ==========================================================================
+   NivaraHealth
+   reports.css
+   Reports | Suggestions | About | Contact
+========================================================================== */
+
+
+/*==========================
+        PAGE HEADER
+===========================*/
+
+.page-header{
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:#fff;
+
+    padding:45px;
+
+    border-radius:24px;
+
+    margin-bottom:35px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+    box-shadow:0 20px 45px rgba(37,99,235,.18);
+
+}
+
+.page-header h1{
+
+    font-size:38px;
+
+    font-weight:700;
+
+}
+
+.page-header p{
+
+    margin-top:8px;
+
+    opacity:.95;
+
+}
+
+
+/*==========================
+      SEARCH SECTION
+===========================*/
+
+.search-section{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:35px;
+
+}
+
+.search-box{
+
+    position:relative;
+
+    flex:1;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    padding:16px 20px 16px 50px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:14px;
+
+    background:#fff;
+
+    box-shadow:0 10px 30px rgba(15,23,42,.08);
+
+    font-size:15px;
+
+}
+
+.search-box i{
+
+    position:absolute;
+
+    left:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:#64748B;
+
+}
+
+.filter-btn{
+
+    background:#2563EB;
+
+    color:#fff;
+
+    padding:15px 28px;
+
+    border-radius:12px;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.filter-btn:hover{
+
+    background:#1D4ED8;
+
+}
+
+
+/*==========================
+      REPORT GRID
+===========================*/
+
+.report-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+
+/*==========================
+      REPORT CARD
+===========================*/
+
+.report-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    box-shadow:0 12px 35px rgba(15,23,42,.06);
+
+    transition:.35s;
+
+    border:1px solid #E5E7EB;
+
+}
+
+.report-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 50px rgba(37,99,235,.12);
+
+}
+
+.report-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.report-icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#EFF6FF;
+
+    color:#2563EB;
+
+    font-size:30px;
+
+}
+
+.report-status{
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.completed{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.pending{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+.report-card h3{
+
+    color:#0F172A;
+
+    margin-bottom:15px;
+
+}
+
+.report-info{
+
+    margin:20px 0;
+
+}
+
+.report-info p{
+
+    margin-bottom:12px;
+
+    color:#64748B;
+
+}
+
+.report-info strong{
+
+    color:#0F172A;
+
+}
+
+
+/*==========================
+      BUTTONS
+===========================*/
+
+.report-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:25px;
+
+}
+
+.view-btn{
+
+    flex:1;
+
+    text-align:center;
+
+    padding:14px;
+
+    background:#2563EB;
+
+    color:#fff;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+}
+
+.download-btn{
+
+    flex:1;
+
+    text-align:center;
+
+    padding:14px;
+
+    background:#10B981;
+
+    color:#fff;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+}
+
+.view-btn:hover{
+
+    background:#1D4ED8;
+
+}
+
+.download-btn:hover{
+
+    background:#059669;
+
+}
+
+
+/*==========================
+      RESPONSIVE
+===========================*/
+
+@media(max-width:992px){
+
+.report-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.page-header{
+
+text-align:center;
+
+justify-content:center;
+
+}
+
+.page-header h1{
+
+font-size:30px;
+
+}
+
+.search-section{
+
+flex-direction:column;
+
+align-items:stretch;
+
+}
+
+.report-buttons{
+
+flex-direction:column;
+
+}
+
+}

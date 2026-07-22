@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | NivaraHealth</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <section class="dashboard">
+
+        <!-- ==========================
+                SIDEBAR
+        =========================== -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+
+                <i class="fa-solid fa-heart-pulse"></i>
+
+                <div>
+
+                    <h2>NivaraHealth</h2>
+
+                    <span>Patient Portal</span>
+
+                </div>
+
+            </div>
+
+            <div class="sidebar-menu">
+
+                <a href="dashboard.html" class="active">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+                <a href="reports.html">
+
+                    <i class="fa-solid fa-file-medical"></i>
+
+                    Reports
+
+                </a>
+
+                <a href="suggestions.html">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    Health Suggestions
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    Appointments
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-pills"></i>
+
+                    Medicines
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-user-doctor"></i>
+
+                    Doctors
+
+                </a>
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+
+                    Logout
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- ==========================
+                MAIN CONTENT
+        =========================== -->
+
+        <main class="main-content">
+
+            <div class="dashboard-header">
+
+                <div>
+
+                    <h1>
+
+                        Welcome Back, Rahul 👋
+
+                    </h1>
+
+                    <p>
+
+                        Here's your health overview for today.
+
+                    </p>
+
+                </div>
+
+                <div class="header-right">
+
+                    <div class="notification">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                    </div>
+
+                    <div class="profile">
+
+                        <img src="images/patient1.jpg" alt="Patient">
+
+                        <div>
+
+                            <h4>Rahul Kumar</h4>
+
+                            <span>Patient ID : NH10254</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==========================
+                    TOP CARDS
+            =========================== -->
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+
+                    <div class="icon blue">
+
+                        <i class="fa-solid fa-heart-pulse"></i>
+
+                    </div>
+
+                    <h2>92%</h2>
+
+                    <p>Overall Health Score</p>
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <div class="icon green">
+
+                        <i class="fa-solid fa-droplet"></i>
+
+                    </div>
+
+                    <h2>120/80</h2>
+
+                    <p>Blood Pressure</p>
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <div class="icon orange">
+
+                        <i class="fa-solid fa-weight-scale"></i>
+
+                    </div>
+
+                    <h2>22.4</h2>
+
+                    <p>BMI Score</p>
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <div class="icon red">
+
+                        <i class="fa-solid fa-syringe"></i>
+
+                    </div>
+
+                    <h2>96 mg/dL</h2>
+
+                    <p>Blood Sugar</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==========================
+                  MAIN GRID START
+            =========================== -->
+
+            <div class="dashboard-grid">
+
+
+
+                <!-- LEFT COLUMN -->
+
+                <div>
+
+                    <div class="health-score">
+
+                        <div class="health-header">
+
+                            <h2>
+
+                                Health Score
+
+                            </h2>
+
+                            <i class="fa-solid fa-chart-line"></i>
+
+                        </div>
+
+                        <div class="health-circle">
+
+                            <div class="health-inner">
+
+                                <h1>92</h1>
+
+                                <span>Excellent</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="health-details">
+
+                            <div class="health-item">
+
+                                <h4>Heart Rate</h4>
+
+                                <p>72 bpm</p>
+
+                            </div>
+
+                            <div class="health-item">
+
+                                <h4>Sleep</h4>
+
+                                <p>7h 45m</p>
+
+                            </div>
+
+                            <div class="health-item">
+
+                                <h4>Calories</h4>
+
+                                <p>2150 kcal</p>
+
+                            </div>
+
+                            <div class="health-item">
+
+                                <h4>Steps</h4>
+
+                                <p>8,452</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                                        <!-- ==========================
+                            RECENT REPORTS
+                    =========================== -->
+
+                    <div class="report-table">
+
+                        <h2>
+
+                            Recent Medical Reports
+
+                        </h2>
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>Report</th>
+
+                                    <th>Date</th>
+
+                                    <th>Doctor</th>
+
+                                    <th>Status</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+
+                                    <td>Complete Blood Count</td>
+
+                                    <td>18 Jul 2026</td>
+
+                                    <td>Dr. Sharma</td>
+
+                                    <td>
+
+                                        <span class="status completed">
+
+                                            Completed
+
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <td>Blood Sugar Test</td>
+
+                                    <td>10 Jul 2026</td>
+
+                                    <td>Dr. Mehta</td>
+
+                                    <td>
+
+                                        <span class="status completed">
+
+                                            Completed
+
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <td>Vitamin D Test</td>
+
+                                    <td>03 Jul 2026</td>
+
+                                    <td>Dr. Rao</td>
+
+                                    <td>
+
+                                        <span class="status pending">
+
+                                            Pending
+
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <td>Thyroid Profile</td>
+
+                                    <td>28 Jun 2026</td>
+
+                                    <td>Dr. Priya</td>
+
+                                    <td>
+
+                                        <span class="status completed">
+
+                                            Completed
+
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT COLUMN -->
+
+                <div class="quick-stats">
+
+                    <div class="small-card">
+
+                        <h3>💧 Water Intake</h3>
+
+                        <div class="progress">
+
+                            <span class="blue" style="width:75%;"></span>
+
+                        </div>
+
+                        <p>2.25 L of 3 L completed</p>
+
+                    </div>
+
+                    <div class="small-card">
+
+                        <h3>🔥 Calories Burned</h3>
+
+                        <div class="progress">
+
+                            <span class="green" style="width:68%;"></span>
+
+                        </div>
+
+                        <p>680 / 1000 kcal</p>
+
+                    </div>
+
+                    <div class="small-card">
+
+                        <h3>😴 Sleep Quality</h3>
+
+                        <div class="progress">
+
+                            <span class="orange" style="width:85%;"></span>
+
+                        </div>
+
+                        <p>7h 45m (Excellent)</p>
+
+                    </div>
+
+                    <div class="appointment-card">
+
+                        <h3>
+
+                            Upcoming Appointment
+
+                        </h3>
+
+                        <p>
+
+                            <i class="fa-solid fa-user-doctor"></i>
+
+                            Dr. Anjali Rao
+
+                        </p>
+
+                        <p>
+
+                            <i class="fa-solid fa-calendar-days"></i>
+
+                            25 July 2026
+
+                        </p>
+
+                        <p>
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            10:30 AM
+
+                        </p>
+
+                        <a href="#" class="appointment-btn">
+
+                            View Details
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </section>
+<script src="script.js"></script>
+</body>
+
+</html>
